@@ -1,0 +1,10 @@
+{
+  "name": "free-book-launch-kit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Fillable, printable KDP book launch kit for indie authors — checklist, promo calendar, review-request tracker, pricing worksheet. Credit: Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}

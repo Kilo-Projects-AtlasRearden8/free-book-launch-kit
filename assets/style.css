@@ -1,0 +1,182 @@
+/* Free Book Launch Kit — shared print styles
+   Asdale Dynamics, LLC
+   Copyright (c) 2026 Asdale Dynamics, LLC */
+
+/* Screen styles: readable on desktop and phone */
+html {
+  line-height: 1.5;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: #1a1a1a;
+  background: #ffffff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+h1 {
+  font-size: 26px;
+  margin: 0 0 8px 0;
+  border-bottom: 3px solid #8b5cf6;
+  padding-bottom: 8px;
+}
+
+h2 {
+  font-size: 20px;
+  margin: 32px 0 12px 0;
+  color: #4c1d95;
+}
+
+p {
+  margin: 0 0 16px 0;
+}
+
+ul, ol {
+  margin: 8px 0 16px 0;
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 14px;
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 8px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #f1f5f9;
+  font-weight: 600;
+}
+
+input, select, textarea {
+  font: inherit;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 4px 0 12px 0;
+  padding: 6px 8px;
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+}
+
+input[type="checkbox"] {
+  width: auto;
+  margin: 0 6px 0 0;
+}
+
+label {
+  font-weight: 500;
+}
+
+.fillable {
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 24px;
+  background: #fafafa;
+}
+
+footer {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.noprint {
+  display: block;
+}
+
+/* Print styles: clean paper output, no screen-only chrome */
+@media print {
+  html {
+    font-size: 15px;
+    background: #ffffff;
+    color: #000000;
+  }
+
+  body {
+    background: #ffffff;
+  }
+
+  .page {
+    max-width: none;
+    margin: 0;
+    padding: 18mm 16mm 16mm 16mm;
+  }
+
+  h1 {
+    border-bottom: 2px solid #000000;
+    font-size: 22px;
+  }
+
+  h2 {
+    page-break-after: avoid;
+    color: #000000;
+  }
+
+  table {
+    page-break-inside: avoid;
+  }
+
+  tr {
+    page-break-inside: avoid;
+  }
+
+  .fillable {
+    background: #ffffff;
+    border: 1px solid #000000;
+    page-break-inside: avoid;
+  }
+
+  input, select, textarea {
+    background: #ffffff;
+    color: #000000;
+    border: 1px solid #000000;
+    width: 100%;
+  }
+
+  input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+    border: 1px solid #000000;
+  }
+
+  .noprint {
+    display: none !important;
+  }
+
+  a[href]:after {
+    content: " (" attr(href) ")";
+    font-size: 80%;
+  }
+
+  footer {
+    color: #000000;
+    border-top: 1px solid #000000;
+  }
+
+  @page {
+    size: Letter;
+    margin: 15mm 15mm 15mm 15mm;
+  }
+}
